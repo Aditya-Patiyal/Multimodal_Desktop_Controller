@@ -1,4 +1,4 @@
-# overlay_test.py
+# demo_overlay.py — manual demo, not an automated test
 
 import time
 from visual.overlay_engine import OverlayEngine

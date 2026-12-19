@@ -1,4 +1,4 @@
-# voice_intent_test.py
+# demo_voice_intent.py — manual demo, not an automated test
 
 from core.state_manager import StateManager
 from core.mode_manager import ModeManager

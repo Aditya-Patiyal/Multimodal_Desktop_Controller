@@ -1,4 +1,4 @@
-# hotword_voice_test.py
+# demo_hotword_voice.py — manual demo, not an automated test
 
 from inputs.voice_input import VoiceInput
 from inputs.hotword_detector import HotwordDetector

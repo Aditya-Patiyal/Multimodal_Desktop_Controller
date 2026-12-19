@@ -1,4 +1,4 @@
-# intent_test.py
+# demo_intent.py — manual demo, not an automated test
 
 from core.intent_parser import IntentParser
 
