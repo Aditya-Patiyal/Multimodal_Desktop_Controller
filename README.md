@@ -37,3 +37,7 @@ A multimodal system to control your desktop using voice, gestures, and more.
 ## Tests and demos
 - `python -m pytest` runs the automated tests in `tests/` (intent parsing and routing; no microphone needed).
 - `demo_*.py` are manual demos that need a microphone or a display: `demo_voice.py`, `demo_voice_intent.py`, `demo_hotword_voice.py`, `demo_overlay.py`, `demo_intent.py`. Run them with `python demo_voice.py` and so on.
+
+## License
+
+[MIT](LICENSE) © 2026 Aditya Patiyal
