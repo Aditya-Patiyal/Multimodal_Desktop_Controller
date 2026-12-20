@@ -1,4 +1,4 @@
-# voice_test.py
+# demo_voice.py — manual demo, not an automated test
 
 from inputs.voice_input import VoiceInput
 

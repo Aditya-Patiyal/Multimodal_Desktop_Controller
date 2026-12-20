@@ -10,7 +10,8 @@ class SystemActions:
         apps = {
             "chrome": "Google Chrome",
             "safari": "Safari",
-            "vscode": "Visual Studio Code"
+            "vscode": "Visual Studio Code",
+            "spotify": "Spotify"
         }
 
         app = apps.get(app_name.lower())
@@ -37,6 +38,23 @@ class SystemActions:
         log("[ACTION] Volume muted")
 
     @staticmethod
-    def play_pause():
-        os.system("osascript -e 'tell application \"Music\" to playpause'")
-        log("[ACTION] Play/Pause media")
+    def unmute():
+        os.system("osascript -e 'set volume output muted false'")
+        log("[ACTION] Volume unmuted")
+
+    @staticmethod
+    def play_pause(mode=None):
+        # mode "PLAY" or "PAUSE" from the parser; None toggles.
+        command = {"PLAY": "play", "PAUSE": "pause"}.get(mode, "playpause")
+        os.system(f"osascript -e 'tell application \"Music\" to {command}'")
+        log(f"[ACTION] Media {command}")
+
+    @staticmethod
+    def next_track():
+        os.system("osascript -e 'tell application \"Music\" to next track'")
+        log("[ACTION] Next track")
+
+    @staticmethod
+    def previous_track():
+        os.system("osascript -e 'tell application \"Music\" to previous track'")
+        log("[ACTION] Previous track")

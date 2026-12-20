@@ -1,0 +1,4 @@
+# Runtime dependencies. System packages are listed in README.md (Setup).
+pynput~=1.8            # global hotkey (core/event_dispatcher.py)
+SpeechRecognition~=3.18  # voice input (inputs/voice_input.py)
+PyAudio~=0.2.14        # microphone access for SpeechRecognition; needs PortAudio

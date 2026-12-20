@@ -28,9 +28,21 @@ class CommandRouter:
         
         elif intent == "MUTE":
             SystemActions.mute()
+
+        elif intent == "UNMUTE":
+            SystemActions.unmute()
         
         elif intent == "PLAY_PAUSE":
-            SystemActions.play_pause()
+            SystemActions.play_pause(payload)
+
+        elif intent == "NEXT_TRACK":
+            SystemActions.next_track()
+
+        elif intent == "PREVIOUS_TRACK":
+            SystemActions.previous_track()
+
+        elif intent == "NO_ACTION":
+            log(f"[ROUTER] Negated command, nothing done: {payload}")
 
         else:
             log(f"[ROUTER] No action for intent: {intent}")
